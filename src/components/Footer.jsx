@@ -1,5 +1,6 @@
 import React from 'react';
 import { FaCoffee, FaFacebook, FaInstagram, FaTwitter, FaMapMarkerAlt, FaPhone, FaEnvelope } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 
 const Footer = () => {
   return (
@@ -88,7 +89,8 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-gray-800 mt-8 pt-8 text-center">
           <p className="text-gray-400">
-            © 2024 CoffeeBlend. All rights reserved. Made with ❤️ and ☕
+            © 2024 CoffeeBlend. All rights reserved. Crafted with ❤️ By <Link to={'creator-profile'}>Ajbib</Link>
+
           </p>
         </div>
       </div>

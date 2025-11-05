@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { FaCoffee, FaShoppingCart, FaBars, FaTimes } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 
 const Header = ({ cartItems, onCartClick }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -18,11 +19,11 @@ const Header = ({ cartItems, onCartClick }) => {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex space-x-8">
-            <a href="#home" className="hover:text-amber-200 transition-colors duration-300">Home</a>
-            <a href="#menu" className="hover:text-amber-200 transition-colors duration-300">Menu</a>
-            <a href="#reviews" className="hover:text-amber-200 transition-colors duration-300">Reviews</a>
-            <a href="#booking" className="hover:text-amber-200 transition-colors duration-300">Book Table</a>
-            <a href="#about" className="hover:text-amber-200 transition-colors duration-300">About</a>
+            <a href='#home' className="hover:text-amber-200 transition-colors duration-300">Home</a>
+            <a href='#menu' className="hover:text-amber-200 transition-colors duration-300">Menu</a>
+            <a href='#reviews' className="hover:text-amber-200 transition-colors duration-300">Reviews</a>
+            <a href='#booking' className="hover:text-amber-200 transition-colors duration-300">Book Table</a>
+            <a href='#about' className="hover:text-amber-200 transition-colors duration-300">About</a>
 
           </nav>
 

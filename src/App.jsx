@@ -7,6 +7,8 @@ import BookingForm from './components/BookingForm';
 import Cart from './components/Cart';
 import Footer from './components/Footer';
 import About from './components/About';
+import { Route, Routes } from 'react-router-dom';
+import CreatorProfile from './components/CreatorProfile'
 
 function App() {
   const [cartItems, setCartItems] = useState([]);
@@ -110,7 +112,11 @@ function App() {
       <About />
 
       {/* Footer */}
+
       <Footer />
+      <Routes>
+        <Route path='creator-profile' element={<CreatorProfile/>}/>
+      </Routes>
     </div>
   );
 }
